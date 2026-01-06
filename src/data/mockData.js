@@ -1,0 +1,161 @@
+import parrotImg from '../assets/parrot.jpg';
+import aboutCollage from '../assets/about-collage.jpg';
+
+export const mockUsers = [
+    {
+        id: '1',
+        name: 'Admin User',
+        email: 'admin@example.com',
+        role: 'admin',
+        avatar: 'https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?ixlib=rb-1.2.1&auto=format&fit=facearea&facepad=2&w=256&h=256&q=80',
+    },
+    {
+        id: '2',
+        name: 'Sunny Shelter',
+        email: 'shelter@example.com',
+        role: 'shelter',
+        location: 'San Francisco, CA',
+        description: 'We help find forever homes for stray animals.',
+        avatar: 'https://images.unsplash.com/photo-1559718062-361eb282717e?auto=format&fit=crop&w=256&h=256',
+    },
+    {
+        id: '3',
+        name: 'John Doe',
+        email: 'user@example.com',
+        role: 'user',
+        savedPets: ['102'],
+        avatar: 'https://images.unsplash.com/photo-1500648767791-00dcc994a43e?ixlib=rb-1.2.1&auto=format&fit=facearea&facepad=2&w=256&h=256&q=80',
+    },
+];
+
+export const mockPets = [
+    {
+        id: '101',
+        name: 'Bella',
+        species: 'Dog',
+        breed: 'Labrador Retriever',
+        age: '2 years',
+        gender: 'Female',
+        size: 'Large',
+        location: 'San Francisco, CA',
+        description: 'Bella is a friendly and energetic Lab who loves playing fetch and swimming.',
+        personality: ['Playful', 'Energetic', 'Friendly'],
+        health: ['Vaccinated', 'Spayed'],
+        images: [
+            'https://images.unsplash.com/photo-1552053831-71594a27632d?auto=format&fit=crop&w=800&q=80',
+            'https://images.unsplash.com/photo-1537151608828-ea2b11777ee8?auto=format&fit=crop&w=800&q=80',
+        ],
+        status: 'available',
+        shelterId: '2',
+        postedAt: '2023-10-01T10:00:00Z',
+    },
+    {
+        id: '102',
+        name: 'Milo',
+        species: 'Cat',
+        breed: 'Tabby',
+        age: '1 year',
+        gender: 'Male',
+        size: 'Medium',
+        location: 'Oakland, CA',
+        description: 'Milo is a calm cuddler looking for a quiet home.',
+        personality: ['Calm', 'Cuddly', 'Independent'],
+        health: ['Vaccinated', 'Neutered'],
+        images: [
+            'https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?auto=format&fit=crop&w=800&q=80',
+        ],
+        status: 'available',
+        shelterId: '2',
+        postedAt: '2023-10-05T14:30:00Z',
+    },
+    {
+        id: '103',
+        name: 'Charlie',
+        species: 'Dog',
+        breed: 'Golden Retriever',
+        age: '4 months',
+        gender: 'Male',
+        size: 'Medium',
+        location: 'San Jose, CA',
+        description: 'Charlie is a goofy puppy who is still learning his manners.',
+        personality: ['Goofy', 'Curious', 'Loving'],
+        health: ['Vaccinated'],
+        images: [
+            'https://images.unsplash.com/photo-1629740032638-58bfd37ebceb?auto=format&fit=crop&w=800&q=80',
+        ],
+        status: 'adopted',
+        shelterId: '2',
+        adoptedBy: '3',
+        postedAt: '2023-09-20T09:00:00Z',
+    },
+    {
+        id: '104',
+        name: 'Luna',
+        species: 'Cat',
+        breed: 'Siamese',
+        age: '3 years',
+        gender: 'Female',
+        size: 'Small',
+        location: 'San Francisco, CA',
+        description: 'Luna is a vocal and affectionate cat who loves attention.',
+        personality: ['Vocal', 'Affectionate', 'Intelligent'],
+        health: ['Vaccinated', 'Spayed'],
+        images: [
+            'https://images.unsplash.com/photo-1513245543132-31f507417b26?auto=format&fit=crop&w=800&q=80',
+        ],
+        status: 'available',
+        shelterId: '2',
+        postedAt: '2023-10-10T12:00:00Z',
+    },
+    {
+        id: '105',
+        name: 'Max',
+        species: 'Dog',
+        breed: 'German Shepherd',
+        age: '5 years',
+        gender: 'Male',
+        size: 'Large',
+        location: 'Fremont, CA',
+        description: 'Max is a loyal protector and a great companion for hiking.',
+        personality: ['Loyal', 'Protective', 'Smart'],
+        health: ['Vaccinated', 'Neutered'],
+        images: [
+            'https://images.unsplash.com/photo-1589941013453-ec89f33b5e95?auto=format&fit=crop&w=800&q=80',
+        ],
+        status: 'available',
+        shelterId: '2',
+        postedAt: '2023-10-02T16:00:00Z',
+    },
+    {
+        id: '106',
+        name: 'Coco',
+        species: 'Bird',
+        breed: 'Parrot',
+        age: '10 years',
+        gender: 'Female',
+        size: 'Small',
+        location: 'San Francisco, CA',
+        description: 'Coco loves to sing and mimic sounds.',
+        personality: ['Vocal', 'Social'],
+        health: ['Healthy'],
+        images: [
+            parrotImg,
+        ],
+        status: 'available',
+        shelterId: '2',
+        postedAt: '2023-10-12T08:00:00Z',
+    },
+];
+
+export const mockRequests = [
+    {
+        id: 'r1',
+        petId: '102',
+        userId: '3',
+        status: 'pending', // pending, approved, rejected
+        message: 'I have a large backyard and experience with cats.',
+        submittedAt: '2023-10-15T10:00:00Z',
+    }
+];
+
+export { aboutCollage };
